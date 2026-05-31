@@ -1,0 +1,90 @@
+{
+  "A_proportion": {
+    "label_ko": "공간 비례",
+    "label_en": "Spatial Proportion",
+    "tags": [
+      "low_eave_line",
+      "deep_overhang",
+      "column_rhythm",
+      "courtyard_ratio",
+      "horizontal_dominance",
+      "low_roofline",
+      "toenmaru_height",
+      "wall_to_opening_ratio",
+      "layered_depth",
+      "threshold_space"
+    ]
+  },
+  "B_material": {
+    "label_ko": "재료 질감",
+    "label_en": "Material Texture",
+    "tags": [
+      "charred_wood",
+      "hanji_texture",
+      "roof_tile_pattern",
+      "granite_stone",
+      "weathered_plaster",
+      "neowajiung_wood",
+      "mud_wall",
+      "aged_timber",
+      "mossy_stone",
+      "patinated_metal",
+      "dancheong_pigment",
+      "peeling_paint_layer",
+      "reed_silver_white",
+      "oxidized_steel"
+    ]
+  },
+  "C_form_principle": {
+    "label_ko": "조형 원리",
+    "label_en": "Formal Principle",
+    "tags": [
+      "emptiness",
+      "low_contrast",
+      "horizontal_flow",
+      "layering",
+      "negative_space",
+      "asymmetric_balance",
+      "curved_ridge_end",
+      "shadow_depth",
+      "stepped_transition",
+      "implied_boundary",
+      "radial_convergence",
+      "joint_as_ornament"
+    ]
+  },
+  "D_landscape": {
+    "label_ko": "풍경 관계",
+    "label_en": "Landscape Relation",
+    "tags": [
+      "mountain_backdrop",
+      "waterside_edge",
+      "narrow_alley",
+      "fortress_wall",
+      "stone_retaining_wall",
+      "garden_framing",
+      "sky_framing",
+      "borrowed_scenery",
+      "topographic_response",
+      "courtyard_sky",
+      "historic_modern_juxtaposition",
+      "five_layer_depth"
+    ]
+  },
+  "E_sequence": {
+    "label_ko": "공간 시퀀스",
+    "label_en": "Spatial Sequence",
+    "tags": [
+      "market_edge_to_residential",
+      "compressed_then_open",
+      "public_to_private_gradient",
+      "alley_to_courtyard",
+      "threshold_sequence",
+      "framed_arrival",
+      "gradual_reveal",
+      "street_to_interior",
+      "layered_entry",
+      "pause_node"
+    ]
+  }
+}

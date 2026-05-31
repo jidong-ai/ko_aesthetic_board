@@ -1,0 +1,614 @@
+{
+  "_meta": {
+    "version": "v3-draft",
+    "source": "Notion '12w 회의 및 작업' — step 1. 수원 팔달구 일대의 전통 건축 (1·2·3차 + B 재료 재군집)",
+    "source_url": "https://www.notion.so/36d05c634e7180428ebaf371d1a2a7a7",
+    "granularity": "cluster-level + 사진은 시각 분류(visual)로 군집에 연결. 정밀 이미지별 태그는 신규 업로드부터 CLIP.",
+    "image_files": "원본은 노션 S3 서명 URL(1시간 만료). 그리드 썸네일을 위해 원본 사진 파일이 별도로 필요. 없으면 palette 타일로 대체 렌더.",
+    "perspective_note": "perspective는 카테고리에서 파생(형태=A+C, 재료=B, 환경=D+E). 각 군집의 perspectives 필드는 표시용 사전계산값.",
+    "e_sequence_note": "step 1(전통 건축)에는 E 공간 시퀀스 데이터가 거의 없음 → 환경 관점은 현재 D 위주. step 2(시장 일대) 분석 적재 시 보강 예정.",
+    "palette_note": "명시된 hex(#D4D0CA, #C8D4A0)와 안료명만 신뢰값. 나머지 정확 hex는 features/color.py가 실제 사진에서 추출 예정 → 추정 색은 verified:false.",
+    "image_inventory": {
+      "source_zip": "수원한국적이미지.zip",
+      "assigned": 25,
+      "clusters_missing_images": [],
+      "missing_note": "수변 계열은 화홍문·수변천 추가로 해소. 나머지 누락은 빈 채로 진행",
+      "unassigned": {
+        "성곽 산책·접근 시퀀스(E, 보류)": [
+          "image 57.png",
+          "image 58.png"
+        ]
+      },
+      "broken_stubs": [
+        "DSCF1453 2.png",
+        "DSCF1454 2.png",
+        "DSCF1455 1.png"
+      ],
+      "broken_note": "149바이트 stub. 정상본 존재로 손실 없음",
+      "excluded": [
+        "Frame 1.png (214MB 합성 보드 추정)"
+      ],
+      "added_now": [
+        "화홍문.png",
+        "수변천.png",
+        "DSCF1390_JPG.jpg",
+        "DSCF1391_JPG.jpg"
+      ],
+      "new_cluster": "env_urban_juxtaposition (차경·도시 병치)"
+    }
+  },
+  "images": [
+    {
+      "id": "img_palmun_1",
+      "file": "DSCF1391.jpg",
+      "subject": "팔달문",
+      "set": 1
+    },
+    {
+      "id": "img_palmun_2",
+      "file": "DSCF1390.jpg",
+      "subject": "팔달문",
+      "set": 1
+    },
+    {
+      "id": "img_wall_walk_1",
+      "file": "DSCF1415.jpg",
+      "subject": "성곽 산책로",
+      "set": 1
+    },
+    {
+      "id": "img_wall_walk_2",
+      "file": "DSCF1417.jpg",
+      "subject": "성곽 산책로",
+      "set": 1
+    },
+    {
+      "id": "img_dongnam_1",
+      "file": "DSCF1420.jpg",
+      "subject": "동남각루",
+      "set": 1
+    },
+    {
+      "id": "img_stone_1",
+      "file": "DSCF1429.jpg",
+      "subject": "성벽 석재",
+      "set": 1
+    },
+    {
+      "id": "img_stone_2",
+      "file": "DSCF1431.jpg",
+      "subject": "성벽 석재",
+      "set": 1
+    },
+    {
+      "id": "img_dancheong_1",
+      "file": "DSCF1437.jpg",
+      "subject": "단청·공포",
+      "set": 1
+    },
+    {
+      "id": "img_dancheong_2",
+      "file": "DSCF1438.jpg",
+      "subject": "단청·공포",
+      "set": 1
+    }
+  ],
+  "clusters": [
+    {
+      "id": "form_eave_city",
+      "perspectives": [
+        "form"
+      ],
+      "set": "2차",
+      "label": "처마 프레임 + 도시 조망",
+      "members": [
+        "DSCF1442 2.png",
+        "DSCF1445 2.png",
+        "DSCF1449 3.png",
+        "DSCF1451 2.png",
+        "DSCF1452 3.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "deep_overhang",
+          "column_rhythm",
+          "wall_to_opening_ratio"
+        ],
+        "C_form_principle": [
+          "shadow_depth",
+          "horizontal_flow",
+          "implied_boundary"
+        ]
+      },
+      "common_tags": [
+        "어두운 처마 프레임",
+        "밝은 도시 배경 명도 점프",
+        "전선·아파트 병치"
+      ],
+      "palette": {
+        "named": [
+          "처마 무광 흑",
+          "기와 흑회",
+          "하늘 백색"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "어두운 처마 구조체와 밝은 도시 경관의 명도 대비. 처마·기둥·난간이 외부 풍경을 그림처럼 가두며, 현대 도시 요소가 전통 처마 아래 병치된다.",
+      "principles": [
+        "01"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "form_dancheong_gongpo",
+      "perspectives": [
+        "form"
+      ],
+      "set": "2차",
+      "label": "단청·공포 내부 구조",
+      "members": [
+        "DSCF1453 3.png",
+        "DSCF1454 4.png",
+        "DSCF1455 3.png",
+        "image 62.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "column_rhythm"
+        ],
+        "C_form_principle": [
+          "joint_as_ornament",
+          "curved_ridge_end",
+          "radial_convergence"
+        ]
+      },
+      "common_tags": [
+        "청록(뇌록)·주홍(진사) 단청",
+        "공포 3차원 교차",
+        "박락 목재 원질",
+        "팔각 방사 수렴"
+      ],
+      "palette": {
+        "named": [
+          "뇌록 청록",
+          "진사 주홍",
+          "백회"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "공포·보·기둥 접합부의 3차원 교차 구조. 풍화로 드러난 목재 원질과 채색 박락이 병존. 팔각 정자에서 8방향 방사 서까래가 단일 절점으로 수렴.",
+      "principles": [
+        "05",
+        "07"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "form_stone_slit_gate",
+      "perspectives": [
+        "form",
+        "environment"
+      ],
+      "set": "2차",
+      "label": "석재 틈새 · 문 · 태극 프레임",
+      "members": [
+        "DSCF1462 2.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "wall_to_opening_ratio",
+          "layered_depth"
+        ],
+        "C_form_principle": [
+          "implied_boundary",
+          "stepped_transition"
+        ],
+        "D_landscape": [
+          "fortress_wall",
+          "borrowed_scenery"
+        ]
+      },
+      "common_tags": [
+        "석재 수평 층위 틈새",
+        "반원 아치 개구부",
+        "태극 문양 목문",
+        "닫힘·열림 공존"
+      ],
+      "palette": {
+        "named": [
+          "화강암 회색",
+          "목문 적갈"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "석재 수평 층위 사이 좁은 틈새로 원경 노출. 닫힘(불투명)과 열림(투과)이 하나의 면에 공존.",
+      "principles": [
+        "06"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "form_circular_gongru",
+      "perspectives": [
+        "form"
+      ],
+      "set": "3차",
+      "label": "원형 공루",
+      "members": [
+        "image 64.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "layered_depth"
+        ],
+        "C_form_principle": [
+          "radial_convergence",
+          "stepped_transition"
+        ]
+      },
+      "common_tags": [
+        "원통형 흑회벽돌",
+        "수평 줄눈 곡률 가시화",
+        "화강암→벽돌 재료 전환",
+        "총안 3단 리듬",
+        "360도 비방향성"
+      ],
+      "palette": {
+        "named": [
+          "흑회 벽돌",
+          "화강암 회색"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "원통형 흑회벽돌. 수평 줄눈이 곡률을 가시화. 화강암 기단에서 소형 벽돌 상부로 재료가 전환되며 곡면 위에서 일어남.",
+      "principles": [
+        "04"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "form_pavilion_inuse",
+      "perspectives": [
+        "form"
+      ],
+      "set": "3차",
+      "label": "정자 실사용 장면",
+      "members": [
+        "DSCF1465 1.png",
+        "DSCF1466 1.png",
+        "DSCF1469 1.png",
+        "DSCF1470 1.png",
+        "image 59.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "toenmaru_height",
+          "column_rhythm",
+          "threshold_space"
+        ],
+        "C_form_principle": [
+          "shadow_depth",
+          "horizontal_flow"
+        ]
+      },
+      "common_tags": [
+        "기단 450~600mm 화강암 착좌면",
+        "기둥 간격=앉는 단위",
+        "처마 그늘이 이용 범위 한정",
+        "계단·난간 비공식 전용",
+        "귀면 계단석"
+      ],
+      "palette": {
+        "named": [
+          "화강암 회색",
+          "목재 주홍",
+          "기와 흑회"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "방화수류정·서북각루. 기단이 자연스러운 착좌면이 되고 기둥 간격이 앉는 단위 모듈. 처마 그늘이 이용 범위를 비계획적으로 한정.",
+      "principles": [
+        "02"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "form_wall_transition",
+      "perspectives": [
+        "form",
+        "environment"
+      ],
+      "set": "3차",
+      "label": "담장 전이 공간",
+      "members": [
+        "DSCF1472 1.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "wall_to_opening_ratio"
+        ],
+        "C_form_principle": [
+          "implied_boundary",
+          "stepped_transition"
+        ],
+        "D_landscape": [
+          "fortress_wall",
+          "narrow_alley"
+        ]
+      },
+      "common_tags": [
+        "지동초 벽돌 담장",
+        "총안→마을 슬릿 번역",
+        "철제 실루엣 문자",
+        "담쟁이 자연 피복"
+      ],
+      "palette": {
+        "named": [
+          "적갈 벽돌",
+          "담쟁이 녹"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "성곽 총안 패턴이 마을 담장 슬릿으로 축소 번역된 현장. 성곽과 마을 미학 연속의 실증. 담쟁이가 인공 재료를 자연화.",
+      "principles": [
+        "06",
+        "07"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "form_waterside_arch",
+      "perspectives": [
+        "form",
+        "environment"
+      ],
+      "set": "3차",
+      "label": "수변 · 교량 · 복합 경관",
+      "members": [
+        "화홍문.png",
+        "수변천.png"
+      ],
+      "categories": {
+        "A_proportion": [
+          "horizontal_dominance",
+          "layered_depth"
+        ],
+        "C_form_principle": [
+          "horizontal_flow",
+          "layering"
+        ],
+        "D_landscape": [
+          "waterside_edge",
+          "five_layer_depth",
+          "borrowed_scenery"
+        ]
+      },
+      "common_tags": [
+        "화홍문 연속 아치+수원천",
+        "수면·수초·성벽·하늘 4단 레이어",
+        "수면 반사 레이어 배증",
+        "난간 기대기 900mm"
+      ],
+      "palette": {
+        "named": [
+          "수면 청회",
+          "성벽 화강암",
+          "하늘 백색"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "화홍문 아치 연속과 수원천. 4단 수평 레이어가 수면 반사로 배증. 수변이 성곽과 시장을 잇는 완충 축 — 남수동 10-7 사이트와 직결.",
+      "principles": [
+        "03"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "mat_dancheong_paint",
+      "perspectives": [
+        "material"
+      ],
+      "set": "B재료",
+      "label": "단청 채색목 — 뇌록·진사·백토",
+      "members": [
+        "DSCF1453 3.png",
+        "DSCF1454 4.png",
+        "DSCF1455 3.png",
+        "image 62.png"
+      ],
+      "categories": {
+        "B_material": [
+          "dancheong_pigment",
+          "peeling_paint_layer",
+          "aged_timber"
+        ]
+      },
+      "common_tags": [
+        "뇌록 청록",
+        "진사 주홍",
+        "백토 백색",
+        "안료 박락 층위"
+      ],
+      "palette": {
+        "named": [
+          "뇌록",
+          "진사",
+          "백토"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "단청 안료 체계(뇌록·진사·백토)가 화면을 채움. 채색층의 박락이 시간 층위를 드러냄.",
+      "principles": [
+        "07"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "mat_stone_tile",
+      "perspectives": [
+        "material"
+      ],
+      "set": "B재료",
+      "label": "석재 · 기와 — 무채색 체계",
+      "members": [
+        "DSCF1457 2.png",
+        "image 60.png",
+        "image 61.png"
+      ],
+      "categories": {
+        "B_material": [
+          "granite_stone",
+          "roof_tile_pattern",
+          "mossy_stone"
+        ]
+      },
+      "common_tags": [
+        "화강암 비정형·정형·조각재 3유형",
+        "점토 기와",
+        "능화문 음각 난간",
+        "연마 화강암 밝은 색역"
+      ],
+      "palette": {
+        "named": [
+          "화강암 회색",
+          "연마 화강암"
+        ],
+        "hex": [
+          "#D4D0CA"
+        ],
+        "verified": true
+      },
+      "analysis": "화강암·점토의 무채색 체계. 능화문 음각 난간으로 연마 화강암 색역이 #D4D0CA로 확장. 석등으로 조각재가 세 번째 유형으로 추가.",
+      "principles": [
+        "02"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "mat_wood_raw",
+      "perspectives": [
+        "material"
+      ],
+      "set": "B재료",
+      "label": "목재 구조 생재 — 주홍 도장 하부 나무 본질",
+      "members": [
+        "DSCF1454 4.png"
+      ],
+      "categories": {
+        "B_material": [
+          "aged_timber",
+          "weathered_plaster",
+          "peeling_paint_layer"
+        ]
+      },
+      "common_tags": [
+        "주홍 도장층",
+        "박락 후 노출 목재 결",
+        "도장-백회-목재 3단 층위"
+      ],
+      "palette": {
+        "named": [
+          "주홍 도장",
+          "노출 목재"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "주홍 도장 하부로 드러나는 나무 본질. 도장층-백회층-목재 결의 3단 층위가 풍화로 동시 노출.",
+      "principles": [
+        "07"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "mat_water_veg",
+      "perspectives": [
+        "material",
+        "environment"
+      ],
+      "set": "B재료",
+      "label": "수변 · 식생 · 토양 — 유기물 색채/질감",
+      "members": [
+        "수변천.png"
+      ],
+      "categories": {
+        "B_material": [
+          "mossy_stone",
+          "reed_silver_white"
+        ],
+        "D_landscape": [
+          "waterside_edge"
+        ]
+      },
+      "common_tags": [
+        "갈대 이삭 은백",
+        "성곽 흑회와 대비",
+        "교목 30%+갈대 25% 식생 비율"
+      ],
+      "palette": {
+        "named": [
+          "갈대 은백",
+          "성곽 흑회"
+        ],
+        "hex": [
+          "#C8D4A0"
+        ],
+        "verified": true
+      },
+      "analysis": "유기물의 색채·질감. 갈대 이삭 은백(#C8D4A0)이 신규 색역으로, 성곽 흑회와 최강 컬러 대비를 형성.",
+      "principles": [
+        "07",
+        "03"
+      ],
+      "image_assignment": "visual"
+    },
+    {
+      "id": "env_urban_juxtaposition",
+      "perspectives": [
+        "environment"
+      ],
+      "set": "추가(현장)",
+      "label": "차경·도시 병치",
+      "members": [
+        "DSCF1390_JPG.jpg",
+        "DSCF1391_JPG.jpg",
+        "image 55.png",
+        "image 56.png"
+      ],
+      "categories": {
+        "D_landscape": [
+          "historic_modern_juxtaposition",
+          "borrowed_scenery",
+          "fortress_wall"
+        ]
+      },
+      "common_tags": [
+        "팔달문 + 현대 도시",
+        "전통 게이트 옆 상점·신호등",
+        "기와 처마와 도시 스카이라인 병치"
+      ],
+      "palette": {
+        "named": [
+          "기와 흑회",
+          "화강석 회",
+          "도시 콘크리트 회"
+        ],
+        "hex": [],
+        "verified": false
+      },
+      "analysis": "전통 게이트(팔달문)가 현대 도시(상점·신호등·아파트)와 한 프레임에 병치되는 차경 관계. 성곽 옆 일상 도시 맥락을 드러낸다.",
+      "principles": [
+        "01"
+      ],
+      "image_assignment": "visual"
+    }
+  ]
+}

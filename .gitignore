@@ -1,0 +1,8 @@
+outputs/*
+!outputs/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+# 가벼운 레포를 원하면 아래 주석 해제 (이미지 제외)
+# corpus/images/*
+# !corpus/images/.gitkeep
